@@ -1,1 +1,5 @@
-0
+Aangezien we met EJS werken maken we ook gebruik van partials, ik had eerst in de head.ejs een header aangemaakt. Hierin staat het logo van UltiTV en deze heb ik wat styling gegeven voor de rest is de header leeg. Daarna ging ik werken aan de rest van de pagina. Voor de indeling heb ik gekozen om een grid te gebruiken. Deze heb ik gemakkelijk kunnen maken via een website, hier is een screenshot van hoe ik de grid had ingedeeld.
+
+<img src="https://user-images.githubusercontent.com/112860052/225872623-a040ceec-36b7-4c6c-9b55-ad4a95898ebb.png" width="60%">
+
+Het opzetten van een goed Node.js bestand gaat makkelijker. In package.json moest ik `"type": "module"` neerzetten zodat de packages gebruikt konden worden. Daarna heb ik `"start": "node index.js"` veranderd in `"start": "node app.js"`. Ik heb dus ook mijn `index.js` bestand veranderd naar `app.js`
