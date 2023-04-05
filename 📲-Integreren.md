@@ -1,1 +1,1 @@
-0
+Net als bij de vorige opdrachten met een API heb ik de website online gezet via Cyclic, voor nu werkt dit goed met de spullen die we voor school aan het doen zijn.
