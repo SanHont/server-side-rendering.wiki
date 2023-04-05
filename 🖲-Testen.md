@@ -1,1 +1,1 @@
-0
+Tijdens een van de code & design reviews ging ik kijken naar mijn website, op dit moment had ik nog niet zoveel waardoor er dus ook weinig te testen was. Deze stap heb ik dus grotendeels overgeslagen bij deze opdracht.
